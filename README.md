@@ -6,13 +6,11 @@
 [![MCP](https://img.shields.io/badge/MCP-io.github.Dxfory%2Fedgar--mcp-555)](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.Dxfory/edgar-mcp)
 [![test](https://github.com/Dxfory/edgar-mcp/actions/workflows/test.yml/badge.svg)](https://github.com/Dxfory/edgar-mcp/actions/workflows/test.yml)
 
-An open-source MCP server that returns **SEC filing numbers** with accession, concept, period and EDGAR URL.
+**Ask for segment revenue and get a number you can check.** This open-source MCP server brings SEC filings into an agent’s workflow. A result includes the filing accession, concept, reporting period and EDGAR link.
 
-**Who this is for:** people already in an IDE chat who need a ticker’s 10-K/10-Q symbols, segment revenue, BDC non-accrual, or Form 4 lines without writing edgartools glue.
+Use it to look up company symbols, segment revenue, BDC non-accruals or Form 4 transactions. You can inspect the underlying filing before using a figure in a model or memo.
 
-**Pain it solves:** models invent segment mix, insider trades, and BDC credit quality. These tools return accession, concept, period, `open_market`, non-accrual method, and the EDGAR index URL so you can check the filing.
-
-**Scope:** four focused jobs on top of [edgartools](https://github.com/dgunning/edgartools) — symbols, segment revenue, BDC non-accrual, Form 4 — each returning accession, concept, period and the EDGAR index URL so every number is checkable.
+Built on [edgartools](https://github.com/dgunning/edgartools). [Package and release notes](https://pypi.org/project/edgar-filings-mcp/1.1.3/).
 
 ## Install
 
